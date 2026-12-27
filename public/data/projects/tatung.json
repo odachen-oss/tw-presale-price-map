@@ -11,9 +11,9 @@
   "theme": "purple",
   "tagText": "萬坪捷運聯開造鎮",
   "kpi": {
-    "mainPrice": "78.0",
-    "count": 898,
-    "range": "62.0 ~ 95.2萬",
+    "mainPrice": "78.1",
+    "count": 903,
+    "range": "62.0~95.2",
     "parking": "265",
     "type1Title": "2房格局均價",
     "type1Price": "78.2",
@@ -563,6 +563,66 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/10",
+      "floor": "21F",
+      "unit": "A03",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 28.69,
+      "price": "2,620萬",
+      "parking": "250萬",
+      "unitPrice": 82.62,
+      "official_label": "A棟A03-21F號"
+    },
+    {
+      "date": "2026/11/03",
+      "floor": "19F",
+      "unit": "A06",
+      "tower": "A棟",
+      "type": "1房",
+      "ping": 18.92,
+      "price": "1,640萬",
+      "parking": "無車位",
+      "unitPrice": 86.67,
+      "official_label": "A棟A06-19F號"
+    },
+    {
+      "date": "2026/11/01",
+      "floor": "23F",
+      "unit": "A03",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 28.69,
+      "price": "2,649萬",
+      "parking": "265萬",
+      "unitPrice": 83.11,
+      "official_label": "A棟A03-23F號"
+    },
+    {
+      "date": "2026/11/01",
+      "floor": "24F",
+      "unit": "A03",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 28.69,
+      "price": "2,360萬",
+      "parking": "無車位",
+      "unitPrice": 82.27,
+      "official_label": "A棟A03-24F號"
+    },
+    {
+      "date": "2026/11/01",
+      "floor": "2F",
+      "unit": "D11",
+      "tower": "D棟",
+      "type": "3房",
+      "ping": 42.34,
+      "price": "3,485萬",
+      "parking": "215萬",
+      "unitPrice": 77.23,
+      "official_label": "D棟D11-02F號"
+    },
     {
       "date": "2026/08/16",
       "floor": "27F",

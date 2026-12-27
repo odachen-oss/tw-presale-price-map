@@ -11,9 +11,9 @@
   "theme": "blue",
   "tagText": "市區景觀宅",
   "kpi": {
-    "mainPrice": "86.8",
-    "count": 87,
-    "range": "82.2~92.4",
+    "mainPrice": "86.7",
+    "count": 92,
+    "range": "80.7~92.3",
     "parking": "250",
     "type1Title": "2房格局均價",
     "type1Price": "86.4",
@@ -295,6 +295,66 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/09",
+      "floor": "6F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 33.84,
+      "price": "3,020萬",
+      "parking": "180萬",
+      "unitPrice": 83.92,
+      "official_label": "B棟B3-06F號"
+    },
+    {
+      "date": "2026/11/08",
+      "floor": "27F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "3房",
+      "ping": 26.34,
+      "price": "2,569萬",
+      "parking": "210萬",
+      "unitPrice": 89.56,
+      "official_label": "A棟A5-27F號"
+    },
+    {
+      "date": "2026/11/07",
+      "floor": "6F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "3房",
+      "ping": 26.34,
+      "price": "2,391萬",
+      "parking": "200萬",
+      "unitPrice": 83.19,
+      "official_label": "A棟A5-06F號"
+    },
+    {
+      "date": "2026/11/06",
+      "floor": "4F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.11,
+      "price": "2,188萬",
+      "parking": "無車位",
+      "unitPrice": 80.72,
+      "official_label": "B棟B7-04F號"
+    },
+    {
+      "date": "2026/11/02",
+      "floor": "11F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "3房",
+      "ping": 26.34,
+      "price": "2,456萬",
+      "parking": "220萬",
+      "unitPrice": 84.89,
+      "official_label": "A棟A5-11F號"
+    },
     {
       "date": "2026/08/25",
       "floor": "8F",

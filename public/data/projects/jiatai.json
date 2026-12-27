@@ -12,7 +12,7 @@
   "tagText": "土城暫緩輕奢地標",
   "kpi": {
     "mainPrice": "76.6",
-    "count": 88,
+    "count": 89,
     "range": "70.0~83.5",
     "parking": "260",
     "type1Title": "2房均價 (20坪)",
@@ -245,6 +245,18 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/05",
+      "floor": "14F",
+      "unit": "H",
+      "tower": "H棟",
+      "type": "2房",
+      "ping": 20.23,
+      "price": "1,853萬",
+      "parking": "255萬",
+      "unitPrice": 79.01,
+      "official_label": "H棟14F號"
+    },
     {
       "date": "2026/08",
       "floor": "19F",

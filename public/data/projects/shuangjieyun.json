@@ -21,9 +21,9 @@
   "defaultUnit": "B",
   "parkingEst": 150,
   "kpi": {
-    "mainPrice": "72.9",
-    "count": 3,
-    "range": "71.5 ~ 73.9萬",
+    "mainPrice": "73.4",
+    "count": 5,
+    "range": "71.5~76.4",
     "parking": "150萬",
     "type1Title": "主力2房均價",
     "type1Price": "72.9萬/坪",
@@ -208,6 +208,30 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/05",
+      "floor": "6F",
+      "unit": "A",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 20.21,
+      "price": "1,605萬",
+      "parking": "150萬",
+      "unitPrice": 72.0,
+      "official_label": "A棟06F號"
+    },
+    {
+      "date": "2026/11/01",
+      "floor": "10F",
+      "unit": "B",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 15.67,
+      "price": "1,197萬",
+      "parking": "無車位",
+      "unitPrice": 76.38,
+      "official_label": "B棟10F號"
+    },
     {
       "date": "2026/08/10",
       "floor": "3F",

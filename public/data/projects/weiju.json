@@ -21,9 +21,9 @@
   "defaultUnit": "E",
   "parkingEst": 180,
   "kpi": {
-    "mainPrice": "78.9",
-    "count": 16,
-    "range": "75.7 ~ 82.7萬",
+    "mainPrice": "78.8",
+    "count": 17,
+    "range": "75.7~82.7",
     "parking": "180萬",
     "type1Title": "1/2房小坪數均價",
     "type1Price": "79.2萬/坪",
@@ -234,6 +234,18 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/08",
+      "floor": "3F",
+      "unit": "B",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 24.61,
+      "price": "2,018萬",
+      "parking": "140萬",
+      "unitPrice": 76.32,
+      "official_label": "B棟03F號"
+    },
     {
       "date": "2026/08/15",
       "floor": "14F",
