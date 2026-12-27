@@ -12,9 +12,9 @@
   "maxFloor": 22,
   "defaultUnit": "A3",
   "kpi": {
-    "mainPrice": "99.5",
-    "count": 94,
-    "range": "95.0 ~ 104.5萬",
+    "mainPrice": "99.3",
+    "count": 105,
+    "range": "89.4~104.5",
     "parking": "300萬",
     "type1Price": "98.5萬/坪",
     "type2Price": "97.8萬/坪",
@@ -172,6 +172,18 @@
       "official_label": "A棟A3-20F號"
     },
     {
+      "date": "2026/08/01",
+      "floor": "16F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 42.56,
+      "price": "4,716萬",
+      "parking": "360萬",
+      "unitPrice": 102.35,
+      "official_label": "A6號"
+    },
+    {
       "date": "2026/07/30",
       "floor": "9F",
       "unit": "A7",
@@ -206,6 +218,30 @@
       "parking": "360萬",
       "unitPrice": 102.4,
       "official_label": "A棟A6-16F號"
+    },
+    {
+      "date": "2026/07/27",
+      "floor": "18F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 42.56,
+      "price": "4,496萬",
+      "parking": "310萬",
+      "unitPrice": 98.35,
+      "official_label": "A6號"
+    },
+    {
+      "date": "2026/07/23",
+      "floor": "21F",
+      "unit": "A8號",
+      "tower": "",
+      "type": "3房",
+      "ping": 30.82,
+      "price": "3,348萬",
+      "parking": "300萬",
+      "unitPrice": 98.9,
+      "official_label": "A8號"
     },
     {
       "date": "2026/07/22",
@@ -304,6 +340,18 @@
       "official_label": "A棟A7-14F號"
     },
     {
+      "date": "2026/07/16",
+      "floor": "17F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 42.56,
+      "price": "4,456萬",
+      "parking": "290萬",
+      "unitPrice": 97.88,
+      "official_label": "A6號"
+    },
+    {
       "date": "2026/07/15",
       "floor": "18F",
       "unit": "A2",
@@ -314,6 +362,54 @@
       "parking": "330萬",
       "unitPrice": 101.5,
       "official_label": "A棟A2-18F號"
+    },
+    {
+      "date": "2026/07/15",
+      "floor": "2F",
+      "unit": "A4號",
+      "tower": "",
+      "type": "3房",
+      "ping": 32.95,
+      "price": "3,300萬",
+      "parking": "260萬",
+      "unitPrice": 92.27,
+      "official_label": "A4號"
+    },
+    {
+      "date": "2026/07/04",
+      "floor": "17F",
+      "unit": "A8號",
+      "tower": "",
+      "type": "3房",
+      "ping": 30.82,
+      "price": "3,578萬",
+      "parking": "590萬",
+      "unitPrice": 96.95,
+      "official_label": "A8號"
+    },
+    {
+      "date": "2026/07/04",
+      "floor": "4F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 51.34,
+      "price": "4,868萬",
+      "parking": "280萬",
+      "unitPrice": 89.37,
+      "official_label": "A6號"
+    },
+    {
+      "date": "2026/07/01",
+      "floor": "20F",
+      "unit": "A8號",
+      "tower": "",
+      "type": "3房",
+      "ping": 30.82,
+      "price": "3,336萬",
+      "parking": "300萬",
+      "unitPrice": 98.51,
+      "official_label": "A8號"
     },
     {
       "date": "2026/06/28",
@@ -460,6 +556,18 @@
       "official_label": "A棟A2-12F號"
     },
     {
+      "date": "2026/06/06",
+      "floor": "15F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 51.34,
+      "price": "5,308萬",
+      "parking": "320萬",
+      "unitPrice": 97.16,
+      "official_label": "A6號"
+    },
+    {
       "date": "2026/06/05",
       "floor": "14F",
       "unit": "A1",
@@ -568,6 +676,18 @@
       "official_label": "A棟A5-03F號"
     },
     {
+      "date": "2026/05/19",
+      "floor": "19F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 42.56,
+      "price": "4,536萬",
+      "parking": "330萬",
+      "unitPrice": 98.82,
+      "official_label": "A6號"
+    },
+    {
       "date": "2026/05/12",
       "floor": "17F",
       "unit": "A3",
@@ -590,6 +710,18 @@
       "parking": "無車位",
       "unitPrice": 100.72,
       "official_label": "A棟A3-12F號"
+    },
+    {
+      "date": "2026/05/11",
+      "floor": "14F",
+      "unit": "A6號",
+      "tower": "",
+      "type": "4房",
+      "ping": 51.34,
+      "price": "5,556萬",
+      "parking": "600萬",
+      "unitPrice": 96.54,
+      "official_label": "A6號"
     },
     {
       "date": "2026/05/02",

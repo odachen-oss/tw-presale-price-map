@@ -1,6 +1,6 @@
 {
   "projectCount": 9,
-  "totalTransactions": 1710,
+  "totalTransactions": 1739,
   "dateRange": "2025/01 ～ 2026/11/10",
   "calibratedDate": "2026/12/27",
   "projects": [
@@ -23,7 +23,7 @@
       "tolerance": 0.75,
       "kpi": {
         "mainPrice": "86.7",
-        "count": 92,
+        "count": 108,
         "range": "80.7~92.3",
         "parking": "250",
         "type1Title": "2房格局均價",
@@ -33,7 +33,7 @@
       },
       "dateSpan": "2026/06/24 ～ 2026/11/09",
       "latestDate": "2026/11/09",
-      "txCount": 92,
+      "txCount": 108,
       "sparkline": [
         {
           "q": "26Q2",
@@ -42,8 +42,8 @@
         },
         {
           "q": "26Q3",
-          "avg": 86.7,
-          "n": 76
+          "avg": 86.72,
+          "n": 92
         },
         {
           "q": "26Q4",
@@ -144,7 +144,7 @@
       "tolerance": 1.75,
       "kpi": {
         "mainPrice": "72.6",
-        "count": 204,
+        "count": 206,
         "range": "61.6~94.3",
         "parking": "250",
         "type1Title": "2房格局均價",
@@ -154,7 +154,7 @@
       },
       "dateSpan": "2025/11 ～ 2026/11/10",
       "latestDate": "2026/11/10",
-      "txCount": 204,
+      "txCount": 206,
       "sparkline": [
         {
           "q": "25Q4",
@@ -168,13 +168,13 @@
         },
         {
           "q": "26Q2",
-          "avg": 73.12,
-          "n": 45
+          "avg": 73.1,
+          "n": 46
         },
         {
           "q": "26Q3",
-          "avg": 74.42,
-          "n": 18
+          "avg": 74.72,
+          "n": 19
         },
         {
           "q": "26Q4",
@@ -332,9 +332,9 @@
       "url591": "https://newhouse.591.com.tw/139524",
       "tolerance": 1.25,
       "kpi": {
-        "mainPrice": "99.5",
-        "count": 94,
-        "range": "95.0 ~ 104.5萬",
+        "mainPrice": "99.3",
+        "count": 105,
+        "range": "89.4~104.5",
         "parking": "300萬",
         "type1Price": "98.5萬/坪",
         "type2Price": "97.8萬/坪",
@@ -343,7 +343,7 @@
       },
       "dateSpan": "2025/11/20 ～ 2026/08/12",
       "latestDate": "2026/08/12",
-      "txCount": 94,
+      "txCount": 105,
       "sparkline": [
         {
           "q": "25Q4",
@@ -357,13 +357,13 @@
         },
         {
           "q": "26Q2",
-          "avg": 99.18,
-          "n": 37
+          "avg": 99.05,
+          "n": 40
         },
         {
           "q": "26Q3",
-          "avg": 100.46,
-          "n": 19
+          "avg": 99.38,
+          "n": 27
         }
       ]
     },

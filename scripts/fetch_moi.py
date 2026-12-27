@@ -86,11 +86,11 @@ def chinese_floor_to_str(fl_raw: str) -> str:
     return fl_raw
 
 
-def download_moi_csv() -> list[list[str]]:
+def download_moi_csv(url: str = MOI_ZIP_URL) -> list[list[str]]:
     ctx = ssl.create_default_context()
     ctx.verify_flags &= ~getattr(ssl, "VERIFY_X509_STRICT", 0)
     req = urllib.request.Request(
-        MOI_ZIP_URL,
+        url,
         headers={
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
             "Accept": "*/*",
@@ -99,26 +99,25 @@ def download_moi_csv() -> list[list[str]]:
     with urllib.request.urlopen(req, timeout=45, context=ctx) as resp:
         zip_bytes = resp.read()
 
+    if zip_bytes[:2] != b"PK":
+        return []
+
     with zipfile.ZipFile(io.BytesIO(zip_bytes)) as zf:
         target = next(
             (n for n in zf.namelist() if n.lower() == "f_lvr_land_b.csv"),
             None,
         )
         if not target:
-            raise RuntimeError("f_lvr_land_b.csv not found in MOI zip")
+            return []
         raw = zf.read(target).decode("utf-8-sig", errors="replace")
         return list(csv.reader(io.StringIO(raw)))
 
 
-def tx_signature(tx: dict) -> tuple[str, str, str, float]:
-    # Normalize floor e.g. '04F' -> '4F'
-    fl = re.sub(r"^0+", "", str(tx.get("floor", "")))
-    return (
-        str(tx.get("date", "")),
-        fl,
-        str(tx.get("unit", "")).strip(),
-        round(float(tx.get("unitPrice", 0)), 1),
-    )
+def tx_signature(tx: dict) -> tuple[str, str]:
+    """Deduplicate by physical apartment (floor, unit) within a project."""
+    fl = re.sub(r"^0+", "", str(tx.get("floor", "")).strip().upper())
+    unit = str(tx.get("unit", "")).strip().upper()
+    return (fl, unit)
 
 
 def compute_sparkline(txs: list[dict]) -> list[dict]:
@@ -142,14 +141,27 @@ def main() -> int:
     projects_dir = os.path.join(data_dir, "projects")
     index_path = os.path.join(data_dir, "projects.json")
 
-    rows = download_moi_csv()
-    if len(rows) < 3:
+    urls = [MOI_ZIP_URL]
+    for arg in sys.argv[1:]:
+        if arg.startswith("--season="):
+            season = arg.split("=", 1)[1].strip()
+            urls.append(
+                f"https://plvr.land.moi.gov.tw/DownloadSeason?season={season}&type=zip&fileName=lvr_landcsv.zip"
+            )
+
+    rows: list[list[str]] = []
+    for u in urls:
+        part = download_moi_csv(u)
+        if len(part) >= 3:
+            rows.extend(part[2:])
+
+    if not rows:
         print("MOI CSV has no data rows.")
         return 0
 
     # Group incoming rows by project id
     incoming: dict[str, list[dict]] = {pid: [] for pid in PROJECT_MATCHERS}
-    for r in rows[2:]:
+    for r in rows:
         if len(r) < 31:
             continue
         case_name = r[28].strip()
