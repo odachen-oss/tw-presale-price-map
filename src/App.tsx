@@ -80,10 +80,11 @@ export function App() {
   // Initial lightweight fetch: index, compareSpecs, landmarks
   useEffect(() => {
     let cancelled = false;
+    const base = import.meta.env.BASE_URL;
     Promise.all([
-      fetch('/data/projects.json').then((r) => r.json()),
-      fetch('/data/compareSpecs.json').then((r) => r.json()),
-      fetch('/data/landmarks.json').then((r) => r.json()),
+      fetch(`${base}data/projects.json`).then((r) => r.json()),
+      fetch(`${base}data/compareSpecs.json`).then((r) => r.json()),
+      fetch(`${base}data/landmarks.json`).then((r) => r.json()),
     ])
       .then(([m, c, l]) => {
         if (cancelled) return;
@@ -113,7 +114,8 @@ export function App() {
 
     let cancelled = false;
     setLoadingDetail(true);
-    fetch(`/data/projects/${selectedId}.json`)
+    const base = import.meta.env.BASE_URL;
+    fetch(`${base}data/projects/${selectedId}.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
