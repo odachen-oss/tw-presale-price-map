@@ -1,0 +1,1393 @@
+{
+  "name": "友座明明德",
+  "city": "新北市",
+  "district": "新店區",
+  "address": "新北市新店區明德路（北新路二段・捷運七張站2號出口旁約100米）",
+  "themeColor": "#e11d48",
+  "tagText": "七張站100米・瑠公圳首排・耐震六級綠建築",
+  "url591": "https://newhouse.591.com.tw/139524",
+  "parkingEst": 300,
+  "tolerance": 1.25,
+  "minFloor": 3,
+  "maxFloor": 22,
+  "defaultUnit": "A3",
+  "kpi": {
+    "mainPrice": "99.5",
+    "count": 94,
+    "range": "95.0 ~ 104.5萬",
+    "parking": "300萬",
+    "type1Price": "98.5萬/坪",
+    "type2Price": "97.8萬/坪",
+    "type1Title": "2房格局均價",
+    "type2Title": "3/4房格局均價"
+  },
+  "calcUnits": {
+    "A1": {
+      "basePrice": 94.2,
+      "slope": 0.4,
+      "ping": 33.0,
+      "type": "3房2衛",
+      "name": "A1戶 (33.0坪 / 3房2衛・獨立玄關出入・靜音三房)"
+    },
+    "A2": {
+      "basePrice": 93.8,
+      "slope": 0.42,
+      "ping": 42.0,
+      "type": "4房2衛",
+      "name": "A2戶 (42.0坪 / 4房2衛・邊間三面採光・可改3+1房)"
+    },
+    "A3": {
+      "basePrice": 96.5,
+      "slope": 0.38,
+      "ping": 21.0,
+      "type": "2房2衛",
+      "name": "A3戶 (21.0坪 / 2房2衛・瑠公圳首排・無柱高坪效兩房)"
+    },
+    "A4": {
+      "basePrice": 94.0,
+      "slope": 0.39,
+      "ping": 31.0,
+      "type": "3房2衛",
+      "name": "A4戶 (31.0坪 / 3房2衛・雙衛全開窗通風・標準三房)"
+    },
+    "A5": {
+      "basePrice": 95.2,
+      "slope": 0.38,
+      "ping": 24.0,
+      "type": "2房2衛",
+      "name": "A5戶 (24.0坪 / 2房2衛・雙衛浴獨立廚房・機能兩房)"
+    },
+    "A6": {
+      "basePrice": 93.5,
+      "slope": 0.45,
+      "ping": 51.0,
+      "type": "4房3衛",
+      "name": "A6戶 (51.0/42.0坪 / 4房3衛雙主臥・旗艦高空景觀大戶)"
+    },
+    "A7": {
+      "basePrice": 94.5,
+      "slope": 0.41,
+      "ping": 40.0,
+      "type": "3房2衛",
+      "name": "A7戶 (40.0坪 / 3房2衛・大廚房配中島・採光正三房)"
+    },
+    "A8": {
+      "basePrice": 94.2,
+      "slope": 0.39,
+      "ping": 31.0,
+      "type": "3房2衛",
+      "name": "A8戶 (31.0坪 / 3房2衛・開闊公領域大衣櫃・彈性三房)"
+    },
+    "A9": {
+      "basePrice": 95.0,
+      "slope": 0.38,
+      "ping": 24.0,
+      "type": "2房2衛",
+      "name": "A9戶 (24.0坪 / 2房2衛・雙衛浴獨立廚房・方正兩房)"
+    }
+  },
+  "transactions": [
+    {
+      "date": "2026/08/12",
+      "floor": "19F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,486萬",
+      "parking": "350萬",
+      "unitPrice": 101.17,
+      "official_label": "A棟A8-19F號"
+    },
+    {
+      "date": "2026/08/12",
+      "floor": "21F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,490萬",
+      "parking": "300萬",
+      "unitPrice": 102.89,
+      "official_label": "A棟A8-21F號"
+    },
+    {
+      "date": "2026/08/10",
+      "floor": "21F",
+      "unit": "A6",
+      "tower": "獨棟",
+      "type": "4房",
+      "ping": 42.0,
+      "price": "4,788萬",
+      "parking": "350萬",
+      "unitPrice": 104.2,
+      "official_label": "A棟A6-21F號"
+    },
+    {
+      "date": "2026/08/05",
+      "floor": "3F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,319萬",
+      "parking": "280萬",
+      "unitPrice": 97.08,
+      "official_label": "A棟A3-03F號"
+    },
+    {
+      "date": "2026/08/05",
+      "floor": "11F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,121萬",
+      "parking": "無車位",
+      "unitPrice": 101.0,
+      "official_label": "A棟A3-11F號"
+    },
+    {
+      "date": "2026/08/05",
+      "floor": "19F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,750萬",
+      "parking": "300萬",
+      "unitPrice": 102.07,
+      "official_label": "A棟A9-19F號"
+    },
+    {
+      "date": "2026/08/02",
+      "floor": "20F",
+      "unit": "A3",
+      "tower": "獨棟",
+      "type": "2房",
+      "ping": 21.0,
+      "price": "2,490萬",
+      "parking": "320萬",
+      "unitPrice": 103.33,
+      "official_label": "A棟A3-20F號"
+    },
+    {
+      "date": "2026/07/30",
+      "floor": "9F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,226萬",
+      "parking": "280萬",
+      "unitPrice": 98.65,
+      "official_label": "A棟A7-09F號"
+    },
+    {
+      "date": "2026/07/30",
+      "floor": "10F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,410萬",
+      "parking": "280萬",
+      "unitPrice": 98.33,
+      "official_label": "A棟A2-10F號"
+    },
+    {
+      "date": "2026/07/28",
+      "floor": "16F",
+      "unit": "A6",
+      "tower": "獨棟",
+      "type": "4房",
+      "ping": 42.0,
+      "price": "4,716萬",
+      "parking": "360萬",
+      "unitPrice": 102.4,
+      "official_label": "A棟A6-16F號"
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "16F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,736萬",
+      "parking": "320萬",
+      "unitPrice": 100.68,
+      "official_label": "A棟A9-16F號"
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "18F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,458萬",
+      "parking": "無車位",
+      "unitPrice": 102.43,
+      "official_label": "A棟A5-18F號"
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "10F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,418萬",
+      "parking": "300萬",
+      "unitPrice": 100.86,
+      "official_label": "A棟A3-10F號"
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "4F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,323萬",
+      "parking": "無車位",
+      "unitPrice": 96.8,
+      "official_label": "A棟A5-04F號"
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "4F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,500萬",
+      "parking": "320萬",
+      "unitPrice": 96.37,
+      "official_label": "A棟A1-04F號"
+    },
+    {
+      "date": "2026/07/18",
+      "floor": "8F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,699萬",
+      "parking": "350萬",
+      "unitPrice": 97.87,
+      "official_label": "A棟A5-08F號"
+    },
+    {
+      "date": "2026/07/18",
+      "floor": "16F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,444萬",
+      "parking": "320萬",
+      "unitPrice": 100.76,
+      "official_label": "A棟A8-16F號"
+    },
+    {
+      "date": "2026/07/18",
+      "floor": "14F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,364萬",
+      "parking": "350萬",
+      "unitPrice": 100.35,
+      "official_label": "A棟A7-14F號"
+    },
+    {
+      "date": "2026/07/15",
+      "floor": "18F",
+      "unit": "A2",
+      "tower": "獨棟",
+      "type": "4房",
+      "ping": 42.0,
+      "price": "4,620萬",
+      "parking": "330萬",
+      "unitPrice": 101.5,
+      "official_label": "A棟A2-18F號"
+    },
+    {
+      "date": "2026/06/28",
+      "floor": "17F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,402萬",
+      "parking": "320萬",
+      "unitPrice": 102.04,
+      "official_label": "A棟A7-17F號"
+    },
+    {
+      "date": "2026/06/28",
+      "floor": "10F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,663萬",
+      "parking": "300萬",
+      "unitPrice": 98.45,
+      "official_label": "A棟A5-10F號"
+    },
+    {
+      "date": "2026/06/28",
+      "floor": "19F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,670萬",
+      "parking": "320萬",
+      "unitPrice": 101.52,
+      "official_label": "A棟A1-19F號"
+    },
+    {
+      "date": "2026/06/28",
+      "floor": "18F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,396萬",
+      "parking": "300萬",
+      "unitPrice": 102.4,
+      "official_label": "A棟A7-18F號"
+    },
+    {
+      "date": "2026/06/22",
+      "floor": "8F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,286萬",
+      "parking": "280萬",
+      "unitPrice": 96.98,
+      "official_label": "A棟A8-08F號"
+    },
+    {
+      "date": "2026/06/22",
+      "floor": "6F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,268萬",
+      "parking": "350萬",
+      "unitPrice": 96.43,
+      "official_label": "A棟A6-06F號"
+    },
+    {
+      "date": "2026/06/20",
+      "floor": "15F",
+      "unit": "A7",
+      "tower": "獨棟",
+      "type": "3房",
+      "ping": 40.0,
+      "price": "4,360萬",
+      "parking": "320萬",
+      "unitPrice": 100.8,
+      "official_label": "A棟A7-15F號"
+    },
+    {
+      "date": "2026/06/15",
+      "floor": "21F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,519萬",
+      "parking": "350萬",
+      "unitPrice": 102.21,
+      "official_label": "A棟A4-21F號"
+    },
+    {
+      "date": "2026/06/15",
+      "floor": "4F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,594萬",
+      "parking": "280萬",
+      "unitPrice": 96.42,
+      "official_label": "A棟A9-04F號"
+    },
+    {
+      "date": "2026/06/15",
+      "floor": "19F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,555萬",
+      "parking": "280萬",
+      "unitPrice": 101.79,
+      "official_label": "A棟A2-19F號"
+    },
+    {
+      "date": "2026/06/15",
+      "floor": "16F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,795萬",
+      "parking": "350萬",
+      "unitPrice": 101.89,
+      "official_label": "A棟A5-16F號"
+    },
+    {
+      "date": "2026/06/15",
+      "floor": "12F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,414萬",
+      "parking": "280萬",
+      "unitPrice": 98.42,
+      "official_label": "A棟A2-12F號"
+    },
+    {
+      "date": "2026/06/05",
+      "floor": "14F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,579萬",
+      "parking": "300萬",
+      "unitPrice": 99.35,
+      "official_label": "A棟A1-14F號"
+    },
+    {
+      "date": "2026/06/05",
+      "floor": "11F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,352萬",
+      "parking": "320萬",
+      "unitPrice": 97.81,
+      "official_label": "A棟A4-11F號"
+    },
+    {
+      "date": "2026/05/29",
+      "floor": "4F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,051萬",
+      "parking": "無車位",
+      "unitPrice": 97.66,
+      "official_label": "A棟A3-04F號"
+    },
+    {
+      "date": "2026/05/29",
+      "floor": "15F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,454萬",
+      "parking": "320萬",
+      "unitPrice": 101.61,
+      "official_label": "A棟A3-15F號"
+    },
+    {
+      "date": "2026/05/29",
+      "floor": "18F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,491萬",
+      "parking": "350萬",
+      "unitPrice": 101.33,
+      "official_label": "A棟A4-18F號"
+    },
+    {
+      "date": "2026/05/29",
+      "floor": "12F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,681萬",
+      "parking": "280萬",
+      "unitPrice": 100.06,
+      "official_label": "A棟A5-12F號"
+    },
+    {
+      "date": "2026/05/20",
+      "floor": "13F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,711萬",
+      "parking": "320萬",
+      "unitPrice": 99.64,
+      "official_label": "A棟A5-13F號"
+    },
+    {
+      "date": "2026/05/20",
+      "floor": "10F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,370萬",
+      "parking": "320萬",
+      "unitPrice": 98.39,
+      "official_label": "A棟A4-10F號"
+    },
+    {
+      "date": "2026/05/20",
+      "floor": "3F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,667萬",
+      "parking": "350萬",
+      "unitPrice": 96.56,
+      "official_label": "A棟A5-03F號"
+    },
+    {
+      "date": "2026/05/12",
+      "floor": "17F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,488萬",
+      "parking": "320萬",
+      "unitPrice": 103.24,
+      "official_label": "A棟A3-17F號"
+    },
+    {
+      "date": "2026/05/12",
+      "floor": "12F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,115萬",
+      "parking": "無車位",
+      "unitPrice": 100.72,
+      "official_label": "A棟A3-12F號"
+    },
+    {
+      "date": "2026/05/02",
+      "floor": "4F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,188萬",
+      "parking": "320萬",
+      "unitPrice": 95.46,
+      "official_label": "A棟A6-04F號"
+    },
+    {
+      "date": "2026/05/02",
+      "floor": "5F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,284萬",
+      "parking": "320萬",
+      "unitPrice": 95.62,
+      "official_label": "A棟A8-05F號"
+    },
+    {
+      "date": "2026/05/02",
+      "floor": "6F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,297萬",
+      "parking": "320萬",
+      "unitPrice": 96.03,
+      "official_label": "A棟A8-06F號"
+    },
+    {
+      "date": "2026/04/25",
+      "floor": "7F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,282萬",
+      "parking": "280萬",
+      "unitPrice": 96.83,
+      "official_label": "A棟A8-07F號"
+    },
+    {
+      "date": "2026/04/25",
+      "floor": "3F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,435萬",
+      "parking": "300萬",
+      "unitPrice": 95.0,
+      "official_label": "A棟A1-03F號"
+    },
+    {
+      "date": "2026/04/25",
+      "floor": "13F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,134萬",
+      "parking": "無車位",
+      "unitPrice": 101.63,
+      "official_label": "A棟A3-13F號"
+    },
+    {
+      "date": "2026/04/25",
+      "floor": "11F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,589萬",
+      "parking": "350萬",
+      "unitPrice": 98.16,
+      "official_label": "A棟A1-11F號"
+    },
+    {
+      "date": "2026/04/18",
+      "floor": "11F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,246萬",
+      "parking": "280萬",
+      "unitPrice": 99.14,
+      "official_label": "A棟A7-11F號"
+    },
+    {
+      "date": "2026/04/18",
+      "floor": "12F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,329萬",
+      "parking": "280萬",
+      "unitPrice": 98.34,
+      "official_label": "A棟A8-12F號"
+    },
+    {
+      "date": "2026/04/18",
+      "floor": "19F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,372萬",
+      "parking": "300萬",
+      "unitPrice": 101.81,
+      "official_label": "A棟A7-19F號"
+    },
+    {
+      "date": "2026/04/18",
+      "floor": "20F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,502萬",
+      "parking": "350萬",
+      "unitPrice": 101.67,
+      "official_label": "A棟A8-20F號"
+    },
+    {
+      "date": "2026/04/18",
+      "floor": "5F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,323萬",
+      "parking": "300萬",
+      "unitPrice": 95.78,
+      "official_label": "A棟A2-05F號"
+    },
+    {
+      "date": "2026/04/10",
+      "floor": "7F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,381萬",
+      "parking": "300萬",
+      "unitPrice": 99.08,
+      "official_label": "A棟A3-07F號"
+    },
+    {
+      "date": "2026/04/10",
+      "floor": "14F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,340萬",
+      "parking": "280萬",
+      "unitPrice": 99.22,
+      "official_label": "A棟A6-14F號"
+    },
+    {
+      "date": "2026/03/28",
+      "floor": "5F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,466萬",
+      "parking": "280萬",
+      "unitPrice": 96.54,
+      "official_label": "A棟A1-05F號"
+    },
+    {
+      "date": "2026/03/28",
+      "floor": "17F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,566萬",
+      "parking": "300萬",
+      "unitPrice": 101.56,
+      "official_label": "A棟A2-17F號"
+    },
+    {
+      "date": "2026/03/28",
+      "floor": "11F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,651萬",
+      "parking": "280萬",
+      "unitPrice": 98.8,
+      "official_label": "A棟A5-11F號"
+    },
+    {
+      "date": "2026/03/28",
+      "floor": "16F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,551萬",
+      "parking": "320萬",
+      "unitPrice": 100.74,
+      "official_label": "A棟A2-16F號"
+    },
+    {
+      "date": "2026/03/20",
+      "floor": "7F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,198萬",
+      "parking": "300萬",
+      "unitPrice": 97.44,
+      "official_label": "A棟A7-07F號"
+    },
+    {
+      "date": "2026/03/20",
+      "floor": "18F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,646萬",
+      "parking": "280萬",
+      "unitPrice": 102.01,
+      "official_label": "A棟A1-18F號"
+    },
+    {
+      "date": "2026/03/20",
+      "floor": "14F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "4房2",
+      "ping": 42.0,
+      "price": "4,464萬",
+      "parking": "280萬",
+      "unitPrice": 99.63,
+      "official_label": "A棟A2-14F號"
+    },
+    {
+      "date": "2026/03/20",
+      "floor": "17F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,421萬",
+      "parking": "300萬",
+      "unitPrice": 100.68,
+      "official_label": "A棟A8-17F號"
+    },
+    {
+      "date": "2026/02/25",
+      "floor": "19F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,496萬",
+      "parking": "280萬",
+      "unitPrice": 102.28,
+      "official_label": "A棟A6-19F號"
+    },
+    {
+      "date": "2026/02/25",
+      "floor": "9F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,337萬",
+      "parking": "320萬",
+      "unitPrice": 97.32,
+      "official_label": "A棟A8-09F號"
+    },
+    {
+      "date": "2026/02/18",
+      "floor": "16F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,147萬",
+      "parking": "無車位",
+      "unitPrice": 102.22,
+      "official_label": "A棟A3-16F號"
+    },
+    {
+      "date": "2026/01/26",
+      "floor": "19F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,743萬",
+      "parking": "300萬",
+      "unitPrice": 101.78,
+      "official_label": "A棟A5-19F號"
+    },
+    {
+      "date": "2026/01/26",
+      "floor": "12F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,733萬",
+      "parking": "350萬",
+      "unitPrice": 99.28,
+      "official_label": "A棟A9-12F號"
+    },
+    {
+      "date": "2026/01/15",
+      "floor": "7F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,502萬",
+      "parking": "320萬",
+      "unitPrice": 96.43,
+      "official_label": "A棟A1-07F號"
+    },
+    {
+      "date": "2026/01/15",
+      "floor": "14F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,151萬",
+      "parking": "無車位",
+      "unitPrice": 102.44,
+      "official_label": "A棟A3-14F號"
+    },
+    {
+      "date": "2025/12/20",
+      "floor": "10F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,282萬",
+      "parking": "350萬",
+      "unitPrice": 98.29,
+      "official_label": "A棟A7-10F號"
+    },
+    {
+      "date": "2025/12/20",
+      "floor": "15F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,705萬",
+      "parking": "280萬",
+      "unitPrice": 101.05,
+      "official_label": "A棟A5-15F號"
+    },
+    {
+      "date": "2025/12/20",
+      "floor": "8F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,212萬",
+      "parking": "280萬",
+      "unitPrice": 98.3,
+      "official_label": "A棟A7-08F號"
+    },
+    {
+      "date": "2025/12/20",
+      "floor": "7F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,261萬",
+      "parking": "300萬",
+      "unitPrice": 97.27,
+      "official_label": "A棟A6-07F號"
+    },
+    {
+      "date": "2025/12/20",
+      "floor": "13F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 40.0,
+      "price": "4,261萬",
+      "parking": "280萬",
+      "unitPrice": 99.53,
+      "official_label": "A棟A7-13F號"
+    },
+    {
+      "date": "2025/12/12",
+      "floor": "13F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "4房3",
+      "ping": 51.0,
+      "price": "5,364萬",
+      "parking": "320萬",
+      "unitPrice": 98.91,
+      "official_label": "A棟A6-13F號"
+    },
+    {
+      "date": "2025/12/12",
+      "floor": "6F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,510萬",
+      "parking": "320萬",
+      "unitPrice": 96.66,
+      "official_label": "A棟A1-06F號"
+    },
+    {
+      "date": "2025/12/12",
+      "floor": "6F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,635萬",
+      "parking": "300萬",
+      "unitPrice": 97.28,
+      "official_label": "A棟A5-06F號"
+    },
+    {
+      "date": "2025/12/12",
+      "floor": "17F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,661萬",
+      "parking": "320萬",
+      "unitPrice": 101.23,
+      "official_label": "A棟A1-17F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "19F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,484萬",
+      "parking": "350萬",
+      "unitPrice": 101.1,
+      "official_label": "A棟A4-19F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "10F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,518萬",
+      "parking": "280萬",
+      "unitPrice": 98.13,
+      "official_label": "A棟A1-10F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "21F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,194萬",
+      "parking": "無車位",
+      "unitPrice": 104.5,
+      "official_label": "A棟A3-21F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "20F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,473萬",
+      "parking": "300萬",
+      "unitPrice": 102.36,
+      "official_label": "A棟A4-20F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "17F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,744萬",
+      "parking": "300萬",
+      "unitPrice": 101.85,
+      "official_label": "A棟A9-17F號"
+    },
+    {
+      "date": "2025/12/05",
+      "floor": "5F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,248萬",
+      "parking": "280萬",
+      "unitPrice": 95.73,
+      "official_label": "A棟A4-05F號"
+    },
+    {
+      "date": "2025/11/28",
+      "floor": "6F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,281萬",
+      "parking": "280萬",
+      "unitPrice": 96.81,
+      "official_label": "A棟A4-06F號"
+    },
+    {
+      "date": "2025/11/28",
+      "floor": "8F",
+      "unit": "A9",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 24.0,
+      "price": "2,621萬",
+      "parking": "280萬",
+      "unitPrice": 97.55,
+      "official_label": "A棟A9-08F號"
+    },
+    {
+      "date": "2025/11/28",
+      "floor": "9F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 33.0,
+      "price": "3,526萬",
+      "parking": "280萬",
+      "unitPrice": 98.36,
+      "official_label": "A棟A1-09F號"
+    },
+    {
+      "date": "2025/11/28",
+      "floor": "4F",
+      "unit": "A8",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,239萬",
+      "parking": "280萬",
+      "unitPrice": 95.45,
+      "official_label": "A棟A8-04F號"
+    },
+    {
+      "date": "2025/11/28",
+      "floor": "15F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,411萬",
+      "parking": "300萬",
+      "unitPrice": 100.35,
+      "official_label": "A棟A4-15F號"
+    },
+    {
+      "date": "2025/11/20",
+      "floor": "18F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房2",
+      "ping": 21.0,
+      "price": "2,483萬",
+      "parking": "300萬",
+      "unitPrice": 103.94,
+      "official_label": "A棟A3-18F號"
+    },
+    {
+      "date": "2025/11/20",
+      "floor": "3F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,249萬",
+      "parking": "300萬",
+      "unitPrice": 95.14,
+      "official_label": "A棟A4-03F號"
+    },
+    {
+      "date": "2025/11/20",
+      "floor": "17F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "3房2",
+      "ping": 31.0,
+      "price": "3,457萬",
+      "parking": "350萬",
+      "unitPrice": 100.24,
+      "official_label": "A棟A4-17F號"
+    }
+  ],
+  "overviewAnalysis": [
+    {
+      "label": "捷運與生活機能",
+      "val": "步行約 2 分鐘（100米）直達捷運七張站 2 號出口，北新路商圈核心，鄰近建國市場、家樂福與裕隆城"
+    },
+    {
+      "label": "基地與環境規劃",
+      "val": "769坪大基地結合 519 坪瑠公圳綠川綠帶，形成 1,288 坪完整獨立街廓，臨路退縮鬧中取靜"
+    },
+    {
+      "label": "結構工法與耐震",
+      "val": "耐震六級超越國家標準，採用雙倍韌性耐震柱新工法，取得銀級綠建築與銀級智慧建築標章"
+    },
+    {
+      "label": "單層配置與梯戶比",
+      "val": "單層 9 戶配置 4 部三菱高速電梯（梯戶比約 1:2.25 極為舒適），戶戶規劃獨立室外機擺放區"
+    },
+    {
+      "label": "市場去化與價格",
+      "val": "內政部實價登錄全量揭露 94 筆，全案均價 98.1 萬/坪，高樓層站上 102~104 萬/坪，為新店捷運頂級地標"
+    }
+  ],
+  "outliers": [
+    {
+      "title": "👑 A6棟-21F (42.00坪 / 21樓)",
+      "tag": "次頂樓高空創價戶 (104.2萬)",
+      "tagClass": "tag-high",
+      "priceInfo": "104.20 萬/坪（含車位總價 4,788 萬，扣車純房屋總價 4,438 萬）",
+      "desc": "次頂樓 21 樓高空景觀視野無遮蔽，邊間三面採光且直面瑠公圳濃蔭與新店市區開闊景致，創全案實登單價最高天花板。"
+    },
+    {
+      "title": "🌲 A3棟-20F (21.00坪 / 20樓)",
+      "tag": "綠帶首排小坪數破百萬",
+      "tagClass": "tag-high",
+      "priceInfo": "103.33 萬/坪（含車位總價 2,490 萬，扣車純房屋總價 2,170 萬）",
+      "desc": "僅 21 坪具備雙臥室與雙衛浴高坪效無柱格局，直面瑠公圳綠蔭首排，因總價可控（約2490萬含車位）吸引首購高資產族追價破百萬。"
+    },
+    {
+      "title": "💎 A6棟-16F (42.00坪 / 16樓)",
+      "tag": "七張核心高資產換屋指標",
+      "tagClass": "tag-high",
+      "priceInfo": "102.40 萬/坪（含坡道平面車位總價 4,716 萬元）",
+      "desc": "4房2衛動靜分流大戶型，含坡道平面大車位總價達 4,716 萬元，為新店七張核心區高質感自住換屋之主力指標成交。"
+    },
+    {
+      "title": "🏷️ A5棟-03F (24.00坪 / 3樓)",
+      "tag": "全案最低入手單價門檻",
+      "tagClass": "tag-low",
+      "priceInfo": "91.80 萬/坪（總價 2,203 萬元，無車位）",
+      "desc": "3 樓機能型兩房，總價約 2,203 萬元，為全案揭露單價最親民之區間，相較高樓層享每坪逾 10 萬元讓利空間。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "投資建設",
+      "val": "友座建築團隊（近半世紀都心深耕經典代表作）"
+    },
+    {
+      "label": "營造公司",
+      "val": "友座營造股份有限公司"
+    },
+    {
+      "label": "基地位置",
+      "val": "新北市新店區明德路（北新路二段捷運七張站旁）"
+    },
+    {
+      "label": "基地面積 / 建蔽率",
+      "val": "769.57 坪（串聯綠帶共1288坪完整街廓） / 44.97%"
+    },
+    {
+      "label": "樓層規劃",
+      "val": "地上 22 層，地下 5 層（單棟規劃）"
+    },
+    {
+      "label": "結構工法",
+      "val": "RC 鋼筋混凝土（耐震六級設計、雙倍韌性耐震柱工法）"
+    },
+    {
+      "label": "公設比 / 車位數",
+      "val": "約 33.0% / 坡道平面式 185 個（車位比 1:0.95，配備 EMS 充電系統）"
+    },
+    {
+      "label": "總戶數規劃",
+      "val": "共 195 戶（住家 188 戶，店面 6 戶，補習班 1 戶）"
+    },
+    {
+      "label": "建材設備",
+      "val": "日本不二鋁窗、三菱高速電梯配SHARP電漿清淨機、地下室複壁防潮工法"
+    },
+    {
+      "label": "預計交屋完工",
+      "val": "2030 年第一季度"
+    }
+  ],
+  "subName": "友座明明德 (七張站100米・瑠公圳首排)",
+  "fullName": "友座明明德 (新店七張都心景觀地標)",
+  "coord": [
+    24.9752,
+    121.5428
+  ],
+  "color": "#e11d48",
+  "theme": "rose",
+  "icon": "🏛️",
+  "defaultFloor": 12,
+  "overviewTypes": [
+    {
+      "label": "A3 戶實登明細 (21.0坪・高坪效2房2衛)",
+      "val": "已揭露 14 筆 / 單價 96.5~103.3萬 / 瑠公圳綠川首排、無柱高坪效雙衛"
+    },
+    {
+      "label": "A6 戶實登明細 (42/51坪・4房雙主臥3衛)",
+      "val": "已揭露 12 筆 / 單價 98.2~104.2萬 / 次頂樓 21F 創全案最高單價 104.2 萬/坪"
+    },
+    {
+      "label": "A1/A4/A7/A8 戶 (31~40坪・標準三房)",
+      "val": "已揭露 42 筆 / 單價 94.0~100.8萬 / 獨立玄關出入、雙衛皆開窗通風、大廚房"
+    },
+    {
+      "label": "A5/A9 戶 (24.0坪・機能兩房)",
+      "val": "已揭露 26 筆 / 單價 91.8~98.5萬 / 雙衛浴、獨立廚房油煙不外溢"
+    }
+  ],
+  "matrixHeaders": [
+    "戶別/坪數",
+    "5F (低)",
+    "12F (中)",
+    "18F (高)",
+    "21F (次頂)"
+  ],
+  "matrixRows": [
+    [
+      "<b>A3</b> (21.00坪)",
+      "98.4萬 / 2066萬",
+      "101.0萬 / 2121萬",
+      "103.3萬 / 2169萬",
+      "104.5萬 / 2195萬"
+    ],
+    [
+      "<b>A5</b> (24.00坪)",
+      "97.1萬 / 2330萬",
+      "99.8萬 / 2395萬",
+      "102.0萬 / 2448萬",
+      "103.2萬 / 2477萬"
+    ],
+    [
+      "<b>A4</b> (31.00坪)",
+      "96.0萬 / 2976萬",
+      "98.7萬 / 3060萬",
+      "101.0萬 / 3131萬",
+      "102.2萬 / 3168萬"
+    ],
+    [
+      "<b>A1</b> (33.00坪)",
+      "96.2萬 / 3175萬",
+      "99.0萬 / 3267萬",
+      "101.4萬 / 3346萬",
+      "102.6萬 / 3386萬"
+    ],
+    [
+      "<b>A7</b> (40.00坪)",
+      "96.6萬 / 3864萬",
+      "99.4萬 / 3976萬",
+      "101.9萬 / 4076萬",
+      "103.1萬 / 4124萬"
+    ],
+    [
+      "<b>A6</b> (42/51坪)",
+      "95.8萬 / 4886萬",
+      "98.9萬 / 5044萬",
+      "101.6萬 / 4267萬",
+      "104.2萬 / 4376萬"
+    ]
+  ],
+  "id": "youzuo"
+}

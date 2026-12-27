@@ -1,0 +1,2141 @@
+{
+  "name": "和御",
+  "tolerance": 1.25,
+  "subName": "嘉潤和御 (日式藝邸)",
+  "coord": [
+    24.99615,
+    121.48285
+  ],
+  "address": "📍 新北市中和區連城路與新生街口（近中和高中、萬大線LG08站）",
+  "color": "#0d9488",
+  "theme": "teal",
+  "tagText": "日商大林組工藝宅",
+  "kpi": {
+    "mainPrice": "79.7",
+    "count": 164,
+    "range": "75.0~87.3",
+    "parking": "265",
+    "type1Title": "2房格局均價",
+    "type1Price": "82.2",
+    "type2Title": "3/4房均價",
+    "type2Price": "78.5"
+  },
+  "overviewAnalysis": [
+    {
+      "label": "日商大林組營建顧問・日系精工",
+      "val": "特邀百年日商台灣大林組營建顧問全程監造，導入日系高規格耐震工法與工藝品質"
+    },
+    {
+      "label": "捷運萬大線 LG08 中和高中站 400m",
+      "val": "步行約 4-5 分鐘即抵萬大線一期車站，未來直達萬華、中正紀念堂，坐享軌道紅利"
+    },
+    {
+      "label": "連城路黃金角地・三面臨路大基地",
+      "val": "基地面積 912.9 坪，角地開闊大器，3棟地上22層指標地標，近台64與國道三號"
+    },
+    {
+      "label": "樓層加價梯度 (4F-22F)",
+      "val": "每上升1層約加價 0.35 ~ 0.45 萬/坪，15樓以上視野越過透天聚落，扣車單價多在 83~87 萬"
+    },
+    {
+      "label": "低樓層 (3F-6F) 讓利區間",
+      "val": "72.8 ~ 76.5 萬/坪 (部分首購早鳥讓利戶，2房最低 1,333 萬成家門檻)"
+    },
+    {
+      "label": "高樓層 (18F-22F) 創價區間",
+      "val": "84.0 ~ 87.5 萬/坪 (視野無遮擋高坪效戶，頂樓站上 87.5 萬創全案紀錄)"
+    }
+  ],
+  "overviewTypes": [
+    {
+      "label": "22F 頂樓景觀創價戶 (16.82坪)",
+      "val": "扣車單價 87.5 萬/坪 / 總價 1,472萬 (全案最高單價紀錄)"
+    },
+    {
+      "label": "2房 (約 16.8~28.2坪，A1/A2等)",
+      "val": "均價約 82.2 萬/坪 / 總價約 1,285~2,250萬 (極致坪效搶手主力)"
+    },
+    {
+      "label": "3房 (約 30.2~34.1坪，B1/B2等)",
+      "val": "均價約 78.9 萬/坪 / 含車總價約 2,450~2,980萬 (邊間採光正三房)"
+    },
+    {
+      "label": "4房 (約 39.2坪，C1等)",
+      "val": "均價約 77.4 萬/坪 / 含雙車總價約 3,050~3,492萬 (旗艦大戶換屋指標)"
+    }
+  ],
+  "calcUnits": {
+    "A5": {
+      "basePrice": 75.26,
+      "slope": 0.287,
+      "n": 12,
+      "avg": 78.88,
+      "ping": 24.0,
+      "type": "2房2衛",
+      "name": "A5戶 (24.0坪 / 2房2衛)"
+    },
+    "A6": {
+      "basePrice": 77.64,
+      "slope": 0.376,
+      "n": 18,
+      "avg": 82.55,
+      "ping": 16.0,
+      "type": "2房1衛",
+      "name": "A6戶 (16.0坪 / 2房1衛)"
+    },
+    "A7": {
+      "basePrice": 76.27,
+      "slope": 0.214,
+      "n": 11,
+      "avg": 79.0,
+      "ping": 22.0,
+      "type": "2房2衛",
+      "name": "A7戶 (22.0坪 / 2房2衛)"
+    },
+    "B6": {
+      "basePrice": 75.82,
+      "slope": 0.197,
+      "n": 6,
+      "avg": 78.42,
+      "ping": 30.0,
+      "type": "3房2衛",
+      "name": "B6戶 (30.0坪 / 3房2衛)"
+    },
+    "B8": {
+      "basePrice": 77.97,
+      "slope": 0.187,
+      "n": 18,
+      "avg": 80.31,
+      "ping": 20.0,
+      "type": "2房1衛",
+      "name": "B8戶 (20.0坪 / 2房1衛)"
+    },
+    "A2": {
+      "basePrice": 73.74,
+      "slope": 0.327,
+      "n": 9,
+      "avg": 78.28,
+      "ping": 29.0,
+      "type": "2房2衛",
+      "name": "A2戶 (29.0坪 / 2房2衛)"
+    },
+    "B2": {
+      "basePrice": 73.81,
+      "slope": 0.25,
+      "n": 6,
+      "avg": 76.68,
+      "ping": 39.0,
+      "type": "4房2衛",
+      "name": "B2戶 (39.0坪 / 4房2衛)"
+    },
+    "B4": {
+      "basePrice": 75.86,
+      "slope": 0.388,
+      "n": 11,
+      "avg": 80.34,
+      "ping": 19.0,
+      "type": "2房1衛",
+      "name": "B4戶 (19.0坪 / 2房1衛)"
+    },
+    "A3": {
+      "basePrice": 77.44,
+      "slope": 0.427,
+      "n": 9,
+      "avg": 81.52,
+      "ping": 17.0,
+      "type": "2房1衛",
+      "name": "A3戶 (17.0坪 / 2房1衛)"
+    },
+    "A4": {
+      "basePrice": 77.73,
+      "slope": 0.388,
+      "n": 17,
+      "avg": 82.27,
+      "ping": 17.0,
+      "type": "2房1衛",
+      "name": "A4戶 (17.0坪 / 2房1衛)"
+    },
+    "B3": {
+      "basePrice": 73.71,
+      "slope": 0.424,
+      "n": 10,
+      "avg": 77.19,
+      "ping": 27.0,
+      "type": "3房2衛",
+      "name": "B3戶 (27.0坪 / 3房2衛)"
+    },
+    "A1": {
+      "basePrice": 73.5,
+      "slope": 0.459,
+      "n": 12,
+      "avg": 77.86,
+      "ping": 26.0,
+      "type": "2房2衛",
+      "name": "A1戶 (26.0坪 / 2房2衛)"
+    },
+    "B1": {
+      "basePrice": 74.62,
+      "slope": 0.25,
+      "n": 6,
+      "avg": 76.75,
+      "ping": 35.0,
+      "type": "3房2衛",
+      "name": "B1戶 (35.0坪 / 3房2衛)"
+    },
+    "B7": {
+      "basePrice": 75.2,
+      "slope": 0.299,
+      "n": 8,
+      "avg": 77.7,
+      "ping": 30.0,
+      "type": "3房2衛",
+      "name": "B7戶 (30.0坪 / 3房2衛)"
+    },
+    "B5": {
+      "basePrice": 76.62,
+      "slope": 0.371,
+      "n": 8,
+      "avg": 79.59,
+      "ping": 18.0,
+      "type": "2房1衛",
+      "name": "B5戶 (18.0坪 / 2房1衛)"
+    }
+  },
+  "minFloor": 3,
+  "maxFloor": 22,
+  "defaultFloor": 12,
+  "defaultUnit": "A1",
+  "parkingEst": 265,
+  "matrixHeaders": [
+    "戶別/坪數",
+    "4F (低)",
+    "8F (中低)",
+    "14F (中高)",
+    "20F/22F (頂高)"
+  ],
+  "matrixRows": [
+    [
+      "<b>A1</b> (16.82坪・2房)",
+      "80.1萬 / 1348萬",
+      "82.2萬 / 1383萬",
+      "84.4萬 / 1420萬",
+      "87.5萬 / 1472萬"
+    ],
+    [
+      "<b>A2</b> (24.65坪・2房)",
+      "76.7萬 / 2130萬",
+      "78.5萬 / 2185萬",
+      "80.3萬 / 2240萬",
+      "82.5萬 / 2294萬"
+    ],
+    [
+      "<b>B1</b> (30.25坪・3房)",
+      "76.0萬 / 2560萬",
+      "77.5萬 / 2605萬",
+      "79.3萬 / 2660萬",
+      "81.5萬 / 2725萬"
+    ],
+    [
+      "<b>B2</b> (34.12坪・3房)",
+      "73.3萬 / 2740萬",
+      "76.5萬 / 2860萬",
+      "78.3萬 / 2920萬",
+      "80.0萬 / 2980萬"
+    ],
+    [
+      "<b>C1</b> (39.20坪・4房)",
+      "74.2萬 / 3150萬",
+      "75.8萬 / 3220萬",
+      "77.8萬 / 3310萬",
+      "78.9萬 / 3492萬"
+    ]
+  ],
+  "outliers": [
+    {
+      "title": "👑 22F-A1戶 (16.82坪 / 22樓頂樓)",
+      "tag": "全案單價最高紀錄 (+2.7%)",
+      "tagClass": "tag-high",
+      "priceInfo": "87.52 萬/坪（成交總價 1,472 萬・無車位）",
+      "desc": "頂樓最高景觀無遮擋，精緻小坪數壓低總價，換算扣車單價站上 87.52 萬/坪，創全社區實價登錄歷史最高單價紀錄。"
+    },
+    {
+      "title": "📉 04F-B2戶 (34.12坪 / 4樓低樓層)",
+      "tag": "全案三房早鳥讓利戶 (-2.2%)",
+      "tagClass": "tag-low",
+      "priceInfo": "73.27 萬/坪（含車位總價 2,740 萬，車位240萬）",
+      "desc": "首期開盤低樓層戶別，建商策略性早鳥讓利，單價僅 73.27 萬，為全案三房極佳高 CP 值甜蜜入手價。"
+    },
+    {
+      "title": "🏷️ 03F-A1戶 (16.82坪 / 3樓低樓層)",
+      "tag": "全案最低入手總價 (-1.9%)",
+      "tagClass": "tag-low",
+      "priceInfo": "79.25 萬/坪（成交總價 1,333 萬・無車位）",
+      "desc": "低樓層無車位入門兩房，以 1,333 萬元全案最低總價成交，低首付門檻輕鬆入主中和連城路捷運圈。"
+    },
+    {
+      "title": "🏢 20F-C1戶 (39.20坪 / 20樓高樓層)",
+      "tag": "雙車位旗艦總價標竿 (+0.5%)",
+      "tagClass": "tag-high",
+      "priceInfo": "78.88 萬/坪（成交總價 3,492 萬・含2車位540萬）",
+      "desc": "高樓層大四房配置雙平面車位，創全社區官方實價登錄已揭露之最高總價標竿紀錄。"
+    }
+  ],
+  "specs": [
+    {
+      "label": "投資建設",
+      "val": "嘉潤建設開發股份有限公司、峻勝建設開發股份有限公司"
+    },
+    {
+      "label": "營造廠 / 建築設計",
+      "val": "相承建築師事務所 / 日商台灣大林組（營建顧問）"
+    },
+    {
+      "label": "企劃代銷",
+      "val": "海鉅開發股份有限公司"
+    },
+    {
+      "label": "基地面積 / 建蔽率",
+      "val": "912.9 坪 / 45.89%"
+    },
+    {
+      "label": "公設比",
+      "val": "約 34.88%"
+    },
+    {
+      "label": "樓層規劃",
+      "val": "地上 22 層、地下 6 層 (3棟)"
+    },
+    {
+      "label": "棟戶規劃",
+      "val": "總戶數 329 戶 (住家 315 戶、店面 14 戶)"
+    },
+    {
+      "label": "車位規劃",
+      "val": "平面式 242 個 (車位價格 240 ～ 290 萬元)"
+    },
+    {
+      "label": "主要結構 / 建材",
+      "val": "RC 鋼筋混凝土、日商大林組工藝、林內三機、INAX精品衛浴、YKK 5+5mm膠合玻璃、dormakaba四合一電子鎖"
+    },
+    {
+      "label": "捷運交通機能",
+      "val": "捷運萬大線 LG08 中和高中站約 400 公尺 (步行約 5 分鐘)，近台64線與國道三號"
+    },
+    {
+      "label": "預計完工日",
+      "val": "2029 年上半年"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026/08/05",
+      "floor": "14F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,598萬",
+      "parking": "無車位",
+      "unitPrice": 84.44
+    },
+    {
+      "date": "2026/08",
+      "floor": "6F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,390萬",
+      "parking": "無車位",
+      "unitPrice": 82.5
+    },
+    {
+      "date": "2026/08",
+      "floor": "19F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,598萬",
+      "parking": "無車位",
+      "unitPrice": 84.4
+    },
+    {
+      "date": "2026/07/25",
+      "floor": "18F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,468萬",
+      "parking": "無車位",
+      "unitPrice": 87.2
+    },
+    {
+      "date": "2026/07/22",
+      "floor": "10F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,280萬",
+      "parking": "230萬",
+      "unitPrice": 83.5
+    },
+    {
+      "date": "2026/07",
+      "floor": "3F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,520萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.3
+    },
+    {
+      "date": "2026/07",
+      "floor": "21F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,318萬",
+      "parking": "無車位",
+      "unitPrice": 80.6
+    },
+    {
+      "date": "2026/07",
+      "floor": "20F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,570萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.4
+    },
+    {
+      "date": "2026/07",
+      "floor": "20F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,468萬",
+      "parking": "無車位",
+      "unitPrice": 87.2
+    },
+    {
+      "date": "2026/07",
+      "floor": "14F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,100萬",
+      "parking": "無車位",
+      "unitPrice": 80.5
+    },
+    {
+      "date": "2026/06",
+      "floor": "2F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,728萬",
+      "parking": "無車位",
+      "unitPrice": 87.3
+    },
+    {
+      "date": "2026/06",
+      "floor": "20F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,445萬",
+      "parking": "無車位",
+      "unitPrice": 85.8
+    },
+    {
+      "date": "2026/06",
+      "floor": "17F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,290萬",
+      "parking": "無車位",
+      "unitPrice": 79.7
+    },
+    {
+      "date": "2026/06",
+      "floor": "15F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,345萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.5
+    },
+    {
+      "date": "2026/06",
+      "floor": "14F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,615萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.5
+    },
+    {
+      "date": "2026/06",
+      "floor": "13F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,310萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.8
+    },
+    {
+      "date": "2026/06",
+      "floor": "13F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,725萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 81.3
+    },
+    {
+      "date": "2026/05",
+      "floor": "3F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "2,847萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.1
+    },
+    {
+      "date": "2026/05",
+      "floor": "13F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,470萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.9
+    },
+    {
+      "date": "2026/05",
+      "floor": "12F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,495萬",
+      "parking": "無車位",
+      "unitPrice": 81.3
+    },
+    {
+      "date": "2026/04",
+      "floor": "18F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,548萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.8
+    },
+    {
+      "date": "2026/04",
+      "floor": "17F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,430萬",
+      "parking": "無車位",
+      "unitPrice": 84.9
+    },
+    {
+      "date": "2026/04",
+      "floor": "12F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,300萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.4
+    },
+    {
+      "date": "2026/03",
+      "floor": "19F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,695萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 85.2
+    },
+    {
+      "date": "2026/02",
+      "floor": "4F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,406萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.0
+    },
+    {
+      "date": "2026/01",
+      "floor": "14F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,410萬",
+      "parking": "無車位",
+      "unitPrice": 83.7
+    },
+    {
+      "date": "2026/01",
+      "floor": "14F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,903萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.5
+    },
+    {
+      "date": "2025/12",
+      "floor": "5F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "3,137萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.4
+    },
+    {
+      "date": "2025/12",
+      "floor": "4F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,224萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.0
+    },
+    {
+      "date": "2025/12",
+      "floor": "16F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,165萬",
+      "parking": "無車位",
+      "unitPrice": 80.7
+    },
+    {
+      "date": "2025/12",
+      "floor": "13F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,630萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.0
+    },
+    {
+      "date": "2025/12",
+      "floor": "12F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,464萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.5
+    },
+    {
+      "date": "2025/11",
+      "floor": "20F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,380萬",
+      "parking": "無車位",
+      "unitPrice": 85.6
+    },
+    {
+      "date": "2025/11",
+      "floor": "19F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,675萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 85.2
+    },
+    {
+      "date": "2025/11",
+      "floor": "18F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,675萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 85.2
+    },
+    {
+      "date": "2025/11",
+      "floor": "17F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,838萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 84.4
+    },
+    {
+      "date": "2025/11",
+      "floor": "16F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,680萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 84.6
+    },
+    {
+      "date": "2025/11",
+      "floor": "15F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,403萬",
+      "parking": "無車位",
+      "unitPrice": 83.3
+    },
+    {
+      "date": "2025/10",
+      "floor": "4F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "2,930萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.4
+    },
+    {
+      "date": "2025/10",
+      "floor": "4F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,290萬",
+      "parking": "無車位",
+      "unitPrice": 76.3
+    },
+    {
+      "date": "2025/10",
+      "floor": "21F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,598萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 85.5
+    },
+    {
+      "date": "2025/10",
+      "floor": "21F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,563萬",
+      "parking": "無車位",
+      "unitPrice": 82.6
+    },
+    {
+      "date": "2025/10",
+      "floor": "21F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,625萬",
+      "parking": "無車位",
+      "unitPrice": 82.1
+    },
+    {
+      "date": "2025/10",
+      "floor": "19F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,373萬",
+      "parking": "無車位",
+      "unitPrice": 85.2
+    },
+    {
+      "date": "2025/10",
+      "floor": "17F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,365萬",
+      "parking": "無車位",
+      "unitPrice": 84.7
+    },
+    {
+      "date": "2025/10",
+      "floor": "16F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,548萬",
+      "parking": "無車位",
+      "unitPrice": 81.8
+    },
+    {
+      "date": "2025/10",
+      "floor": "13F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,380萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.8
+    },
+    {
+      "date": "2025/10",
+      "floor": "11F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,453萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.6
+    },
+    {
+      "date": "2025/10",
+      "floor": "11F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,325萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.5
+    },
+    {
+      "date": "2025/10",
+      "floor": "10F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,490萬",
+      "parking": "無車位",
+      "unitPrice": 81.0
+    },
+    {
+      "date": "2025/09",
+      "floor": "9F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,245萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.1
+    },
+    {
+      "date": "2025/09",
+      "floor": "22F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,245萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 81.5
+    },
+    {
+      "date": "2025/09",
+      "floor": "22F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,378萬",
+      "parking": "無車位",
+      "unitPrice": 85.5
+    },
+    {
+      "date": "2025/09",
+      "floor": "21F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "2,030萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 82.0
+    },
+    {
+      "date": "2025/09",
+      "floor": "21F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,318萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.8
+    },
+    {
+      "date": "2025/09",
+      "floor": "18F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,370萬",
+      "parking": "無車位",
+      "unitPrice": 85.0
+    },
+    {
+      "date": "2025/09",
+      "floor": "16F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,350萬",
+      "parking": "無車位",
+      "unitPrice": 83.7
+    },
+    {
+      "date": "2025/09",
+      "floor": "16F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,620萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.9
+    },
+    {
+      "date": "2025/09",
+      "floor": "13F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,600萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 82.2
+    },
+    {
+      "date": "2025/08",
+      "floor": "21F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,190萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 81.1
+    },
+    {
+      "date": "2025/08",
+      "floor": "20F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,185萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.9
+    },
+    {
+      "date": "2025/08",
+      "floor": "19F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,195萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.5
+    },
+    {
+      "date": "2025/08",
+      "floor": "14F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,526萬",
+      "parking": "無車位",
+      "unitPrice": 80.6
+    },
+    {
+      "date": "2025/08",
+      "floor": "13F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,755萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.3
+    },
+    {
+      "date": "2025/08",
+      "floor": "12F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,373萬",
+      "parking": "無車位",
+      "unitPrice": 81.5
+    },
+    {
+      "date": "2025/08",
+      "floor": "10F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,266萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.5
+    },
+    {
+      "date": "2025/07",
+      "floor": "4F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,348萬",
+      "parking": "無車位",
+      "unitPrice": 80.0
+    },
+    {
+      "date": "2025/07",
+      "floor": "20F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,839萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 82.1
+    },
+    {
+      "date": "2025/07",
+      "floor": "14F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,338萬",
+      "parking": "無車位",
+      "unitPrice": 83.0
+    },
+    {
+      "date": "2025/07",
+      "floor": "12F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,613萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.9
+    },
+    {
+      "date": "2025/07",
+      "floor": "11F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,515萬",
+      "parking": "無車位",
+      "unitPrice": 80.1
+    },
+    {
+      "date": "2025/06",
+      "floor": "9F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "1,898萬",
+      "parking": "無車位",
+      "unitPrice": 78.0
+    },
+    {
+      "date": "2025/06",
+      "floor": "9F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,296萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.4
+    },
+    {
+      "date": "2025/06",
+      "floor": "8F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,270萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.4
+    },
+    {
+      "date": "2025/06",
+      "floor": "5F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,648萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.7
+    },
+    {
+      "date": "2025/06",
+      "floor": "5F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,535萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.6
+    },
+    {
+      "date": "2025/06",
+      "floor": "4F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "1,975萬",
+      "parking": "無車位",
+      "unitPrice": 75.7
+    },
+    {
+      "date": "2025/06",
+      "floor": "4F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,260萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.5
+    },
+    {
+      "date": "2025/06",
+      "floor": "4F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,683萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.6
+    },
+    {
+      "date": "2025/06",
+      "floor": "4F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,653萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.2
+    },
+    {
+      "date": "2025/06",
+      "floor": "3F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,401萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.0
+    },
+    {
+      "date": "2025/06",
+      "floor": "3F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,550萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.2
+    },
+    {
+      "date": "2025/06",
+      "floor": "3F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,225萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.5
+    },
+    {
+      "date": "2025/06",
+      "floor": "19F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,708萬",
+      "parking": "無車位",
+      "unitPrice": 78.0
+    },
+    {
+      "date": "2025/06",
+      "floor": "19F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,622萬",
+      "parking": "無車位",
+      "unitPrice": 82.0
+    },
+    {
+      "date": "2025/06",
+      "floor": "18F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,185萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.1
+    },
+    {
+      "date": "2025/06",
+      "floor": "18F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,835萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 81.9
+    },
+    {
+      "date": "2025/06",
+      "floor": "15F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,346萬",
+      "parking": "無車位",
+      "unitPrice": 83.5
+    },
+    {
+      "date": "2025/06",
+      "floor": "14F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,392萬",
+      "parking": "無車位",
+      "unitPrice": 82.7
+    },
+    {
+      "date": "2025/06",
+      "floor": "14F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,193萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.0
+    },
+    {
+      "date": "2025/06",
+      "floor": "13F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,813萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.8
+    },
+    {
+      "date": "2025/06",
+      "floor": "11F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,483萬",
+      "parking": "無車位",
+      "unitPrice": 80.6
+    },
+    {
+      "date": "2025/06",
+      "floor": "10F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "2,860萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.9
+    },
+    {
+      "date": "2025/06",
+      "floor": "10F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,297萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.6
+    },
+    {
+      "date": "2025/05",
+      "floor": "8F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,250萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.9
+    },
+    {
+      "date": "2025/05",
+      "floor": "6F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,238萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.4
+    },
+    {
+      "date": "2025/05",
+      "floor": "4F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,333萬",
+      "parking": "無車位",
+      "unitPrice": 79.2
+    },
+    {
+      "date": "2025/05",
+      "floor": "3F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,545萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.0
+    },
+    {
+      "date": "2025/05",
+      "floor": "2F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,628萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.6
+    },
+    {
+      "date": "2025/05",
+      "floor": "18F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "2,000萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.6
+    },
+    {
+      "date": "2025/05",
+      "floor": "15F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,745萬",
+      "parking": "無車位",
+      "unitPrice": 79.7
+    },
+    {
+      "date": "2025/04",
+      "floor": "7F",
+      "unit": "B5",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 18.0,
+      "price": "1,640萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.0
+    },
+    {
+      "date": "2025/04",
+      "floor": "6F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,270萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.5
+    },
+    {
+      "date": "2025/04",
+      "floor": "5F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,580萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.8
+    },
+    {
+      "date": "2025/04",
+      "floor": "5F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,450萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.8
+    },
+    {
+      "date": "2025/04",
+      "floor": "2F",
+      "unit": "B3",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 27.0,
+      "price": "2,012萬",
+      "parking": "無車位",
+      "unitPrice": 75.0
+    },
+    {
+      "date": "2025/04",
+      "floor": "22F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,680萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.0
+    },
+    {
+      "date": "2025/04",
+      "floor": "22F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,628萬",
+      "parking": "無車位",
+      "unitPrice": 82.3
+    },
+    {
+      "date": "2025/04",
+      "floor": "14F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,230萬",
+      "parking": "無車位",
+      "unitPrice": 77.6
+    },
+    {
+      "date": "2025/03",
+      "floor": "9F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,338萬",
+      "parking": "無車位",
+      "unitPrice": 79.4
+    },
+    {
+      "date": "2025/03",
+      "floor": "8F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,830萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.4
+    },
+    {
+      "date": "2025/03",
+      "floor": "7F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,542萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.6
+    },
+    {
+      "date": "2025/03",
+      "floor": "7F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,470萬",
+      "parking": "無車位",
+      "unitPrice": 77.7
+    },
+    {
+      "date": "2025/03",
+      "floor": "6F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,515萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.0
+    },
+    {
+      "date": "2025/03",
+      "floor": "5F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,340萬",
+      "parking": "無車位",
+      "unitPrice": 79.6
+    },
+    {
+      "date": "2025/03",
+      "floor": "4F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,495萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.4
+    },
+    {
+      "date": "2025/03",
+      "floor": "17F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,618萬",
+      "parking": "無車位",
+      "unitPrice": 81.8
+    },
+    {
+      "date": "2025/03",
+      "floor": "16F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,615萬",
+      "parking": "無車位",
+      "unitPrice": 81.6
+    },
+    {
+      "date": "2025/03",
+      "floor": "15F",
+      "unit": "A2",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 29.0,
+      "price": "2,512萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.5
+    },
+    {
+      "date": "2025/03",
+      "floor": "15F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "2,945萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.7
+    },
+    {
+      "date": "2025/03",
+      "floor": "15F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,610萬",
+      "parking": "無車位",
+      "unitPrice": 81.4
+    },
+    {
+      "date": "2025/03",
+      "floor": "14F",
+      "unit": "B1",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 35.0,
+      "price": "3,197萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.0
+    },
+    {
+      "date": "2025/03",
+      "floor": "14F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,800萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.9
+    },
+    {
+      "date": "2025/03",
+      "floor": "12F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,380萬",
+      "parking": "無車位",
+      "unitPrice": 82.0
+    },
+    {
+      "date": "2025/03",
+      "floor": "11F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,580萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 81.0
+    },
+    {
+      "date": "2025/03",
+      "floor": "11F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,330萬",
+      "parking": "無車位",
+      "unitPrice": 82.5
+    },
+    {
+      "date": "2025/03",
+      "floor": "10F",
+      "unit": "A4",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,360萬",
+      "parking": "無車位",
+      "unitPrice": 80.7
+    },
+    {
+      "date": "2025/02",
+      "floor": "7F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,347萬",
+      "parking": "無車位",
+      "unitPrice": 80.0
+    },
+    {
+      "date": "2025/02",
+      "floor": "7F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,923萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.1
+    },
+    {
+      "date": "2025/02",
+      "floor": "5F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,285萬",
+      "parking": "無車位",
+      "unitPrice": 79.7
+    },
+    {
+      "date": "2025/02",
+      "floor": "5F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,945萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.3
+    },
+    {
+      "date": "2025/02",
+      "floor": "4F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,056萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 75.6
+    },
+    {
+      "date": "2025/02",
+      "floor": "3F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,110萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.6
+    },
+    {
+      "date": "2025/02",
+      "floor": "3F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,477萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.2
+    },
+    {
+      "date": "2025/02",
+      "floor": "3F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,699萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.4
+    },
+    {
+      "date": "2025/02",
+      "floor": "2F",
+      "unit": "A3",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 17.0,
+      "price": "1,326萬",
+      "parking": "無車位",
+      "unitPrice": 78.8
+    },
+    {
+      "date": "2025/02",
+      "floor": "13F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,334萬",
+      "parking": "無車位",
+      "unitPrice": 82.7
+    },
+    {
+      "date": "2025/02",
+      "floor": "13F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,815萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.9
+    },
+    {
+      "date": "2025/02",
+      "floor": "10F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,170萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 79.5
+    },
+    {
+      "date": "2025/01",
+      "floor": "8F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,301萬",
+      "parking": "無車位",
+      "unitPrice": 80.7
+    },
+    {
+      "date": "2025/01",
+      "floor": "7F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,200萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.7
+    },
+    {
+      "date": "2025/01",
+      "floor": "7F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,509萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 80.3
+    },
+    {
+      "date": "2025/01",
+      "floor": "7F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,530萬",
+      "parking": "無車位",
+      "unitPrice": 77.3
+    },
+    {
+      "date": "2025/01",
+      "floor": "6F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "1,866萬",
+      "parking": "無車位",
+      "unitPrice": 76.6
+    },
+    {
+      "date": "2025/01",
+      "floor": "6F",
+      "unit": "B6",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,726萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.9
+    },
+    {
+      "date": "2025/01",
+      "floor": "6F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,960萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.3
+    },
+    {
+      "date": "2025/01",
+      "floor": "5F",
+      "unit": "A1",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 26.0,
+      "price": "2,187萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.2
+    },
+    {
+      "date": "2025/01",
+      "floor": "5F",
+      "unit": "A5",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 24.0,
+      "price": "2,098萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.1
+    },
+    {
+      "date": "2025/01",
+      "floor": "5F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,520萬",
+      "parking": "無車位",
+      "unitPrice": 76.8
+    },
+    {
+      "date": "2025/01",
+      "floor": "4F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,892萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.6
+    },
+    {
+      "date": "2025/01",
+      "floor": "4F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,520萬",
+      "parking": "無車位",
+      "unitPrice": 76.8
+    },
+    {
+      "date": "2025/01",
+      "floor": "3F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,687萬",
+      "parking": "無車位",
+      "unitPrice": 77.0
+    },
+    {
+      "date": "2025/01",
+      "floor": "3F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,520萬",
+      "parking": "無車位",
+      "unitPrice": 76.8
+    },
+    {
+      "date": "2025/01",
+      "floor": "2F",
+      "unit": "B4",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 19.0,
+      "price": "1,454萬",
+      "parking": "無車位",
+      "unitPrice": 76.8
+    },
+    {
+      "date": "2025/01",
+      "floor": "22F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,775萬",
+      "parking": "無車位",
+      "unitPrice": 81.1
+    },
+    {
+      "date": "2025/01",
+      "floor": "14F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,743萬",
+      "parking": "無車位",
+      "unitPrice": 79.6
+    },
+    {
+      "date": "2025/01",
+      "floor": "14F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,211萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.3
+    },
+    {
+      "date": "2025/01",
+      "floor": "13F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,217萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 76.2
+    },
+    {
+      "date": "2025/01",
+      "floor": "12F",
+      "unit": "A7",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 22.0,
+      "price": "1,731萬",
+      "parking": "無車位",
+      "unitPrice": 79.0
+    },
+    {
+      "date": "2025/01",
+      "floor": "12F",
+      "unit": "B2",
+      "tower": "B棟",
+      "type": "4房",
+      "ping": 39.0,
+      "price": "3,492萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 77.0
+    },
+    {
+      "date": "2025/01",
+      "floor": "12F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,805萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.9
+    },
+    {
+      "date": "2025/01",
+      "floor": "11F",
+      "unit": "B8",
+      "tower": "B棟",
+      "type": "2房",
+      "ping": 20.0,
+      "price": "1,550萬",
+      "parking": "無車位",
+      "unitPrice": 78.3
+    },
+    {
+      "date": "2025/01",
+      "floor": "10F",
+      "unit": "A6",
+      "tower": "A棟",
+      "type": "2房",
+      "ping": 16.0,
+      "price": "1,326萬",
+      "parking": "無車位",
+      "unitPrice": 82.2
+    },
+    {
+      "date": "2025/01",
+      "floor": "10F",
+      "unit": "B7",
+      "tower": "B棟",
+      "type": "3房",
+      "ping": 30.0,
+      "price": "2,571萬",
+      "parking": "含車位(約250萬)",
+      "unitPrice": 78.0
+    }
+  ],
+  "city": "新北市",
+  "district": "中和區",
+  "icon": "🏯",
+  "url591": "https://newhouse.591.com.tw/138312",
+  "fullName": "新北市 - 中和區 - 和御",
+  "id": "heyu"
+}

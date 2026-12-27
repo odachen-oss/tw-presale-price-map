@@ -1,0 +1,480 @@
+{
+  "projectCount": 9,
+  "totalTransactions": 1692,
+  "dateRange": "2025/01 ～ 2026/08/25",
+  "calibratedDate": "2026/10/10",
+  "projects": [
+    {
+      "id": "baoya",
+      "name": "寶亞世界公館",
+      "subName": "寶亞世界公館 (寶亞世界公舘)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "📍 新北市中和區中和路217巷旁（近中和國小、南山中學、景安站）",
+      "coord": [
+        25.00035,
+        121.50345
+      ],
+      "color": "var(--primary)",
+      "theme": "blue",
+      "icon": "🏢",
+      "tagText": "市區景觀宅",
+      "url591": "https://newhouse.591.com.tw/140316",
+      "tolerance": 0.75,
+      "kpi": {
+        "mainPrice": "86.8",
+        "count": 87,
+        "range": "82.2~92.4",
+        "parking": "250",
+        "type1Title": "2房格局均價",
+        "type1Price": "86.4",
+        "type2Title": "3房格局均價",
+        "type2Price": "87.1"
+      },
+      "dateSpan": "2026/06/24 ～ 2026/08/25",
+      "latestDate": "2026/08/25",
+      "txCount": 87,
+      "sparkline": [
+        {
+          "q": "26Q2",
+          "avg": 87.5,
+          "n": 11
+        },
+        {
+          "q": "26Q3",
+          "avg": 86.7,
+          "n": 76
+        }
+      ]
+    },
+    {
+      "id": "tatung",
+      "name": "大同新紀元",
+      "subName": "大同新紀元 (捷運萬大線LG07連城錦和站聯開案)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "📍 新北市中和區連城路、錦和路口 (建一路245號旁)",
+      "coord": [
+        24.9968,
+        121.49085
+      ],
+      "color": "var(--purple)",
+      "theme": "purple",
+      "icon": "🚆",
+      "tagText": "萬坪捷運聯開造鎮",
+      "url591": "https://newhouse.591.com.tw/136365",
+      "tolerance": 2.0,
+      "kpi": {
+        "mainPrice": "78.0",
+        "count": 898,
+        "range": "62.0 ~ 95.2萬",
+        "parking": "265",
+        "type1Title": "2房格局均價",
+        "type1Price": "78.2",
+        "type2Title": "3房格局均價",
+        "type2Price": "76.8"
+      },
+      "dateSpan": "2025/01 ～ 2026/08/16",
+      "latestDate": "2026/08/16",
+      "txCount": 898,
+      "sparkline": [
+        {
+          "q": "25Q1",
+          "avg": 78.01,
+          "n": 484
+        },
+        {
+          "q": "25Q2",
+          "avg": 78.94,
+          "n": 99
+        },
+        {
+          "q": "25Q3",
+          "avg": 78.04,
+          "n": 54
+        },
+        {
+          "q": "25Q4",
+          "avg": 77.6,
+          "n": 83
+        },
+        {
+          "q": "26Q1",
+          "avg": 77.72,
+          "n": 69
+        },
+        {
+          "q": "26Q2",
+          "avg": 77.42,
+          "n": 67
+        },
+        {
+          "q": "26Q3",
+          "avg": 79.1,
+          "n": 42
+        }
+      ]
+    },
+    {
+      "id": "fengsen",
+      "name": "豐森大境",
+      "subName": "豐森大境 (家泰×亞昕×寶盛 2146坪森鄰純住造鎮)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "📍 新北市中和區復興路49巷6號旁（近景安雙捷、南勢角站，面保護區綠意）",
+      "coord": [
+        24.98825,
+        121.50375
+      ],
+      "color": "var(--success)",
+      "theme": "green",
+      "icon": "🌳",
+      "tagText": "2146坪森鄰純住",
+      "url591": "https://newhouse.591.com.tw/140134",
+      "tolerance": 1.75,
+      "kpi": {
+        "mainPrice": "72.5",
+        "count": 200,
+        "range": "61.6~94.3",
+        "parking": "250",
+        "type1Title": "2房格局均價",
+        "type1Price": "73.8",
+        "type2Title": "3房格局均價",
+        "type2Price": "71.5"
+      },
+      "dateSpan": "2025/11 ～ 2026/08/17",
+      "latestDate": "2026/08/17",
+      "txCount": 200,
+      "sparkline": [
+        {
+          "q": "25Q4",
+          "avg": 72.52,
+          "n": 97
+        },
+        {
+          "q": "26Q1",
+          "avg": 71.21,
+          "n": 40
+        },
+        {
+          "q": "26Q2",
+          "avg": 73.12,
+          "n": 45
+        },
+        {
+          "q": "26Q3",
+          "avg": 74.42,
+          "n": 18
+        }
+      ]
+    },
+    {
+      "id": "heyu",
+      "name": "和御",
+      "subName": "嘉潤和御 (日式藝邸)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "📍 新北市中和區連城路與新生街口（近中和高中、萬大線LG08站）",
+      "coord": [
+        24.99615,
+        121.48285
+      ],
+      "color": "#0d9488",
+      "theme": "teal",
+      "icon": "🏯",
+      "tagText": "日商大林組工藝宅",
+      "url591": "https://newhouse.591.com.tw/138312",
+      "tolerance": 1.25,
+      "kpi": {
+        "mainPrice": "79.7",
+        "count": 164,
+        "range": "75.0~87.3",
+        "parking": "265",
+        "type1Title": "2房格局均價",
+        "type1Price": "82.2",
+        "type2Title": "3/4房均價",
+        "type2Price": "78.5"
+      },
+      "dateSpan": "2025/01 ～ 2026/08/05",
+      "latestDate": "2026/08/05",
+      "txCount": 164,
+      "sparkline": [
+        {
+          "q": "25Q1",
+          "avg": 78.65,
+          "n": 55
+        },
+        {
+          "q": "25Q2",
+          "avg": 78.35,
+          "n": 38
+        },
+        {
+          "q": "25Q3",
+          "avg": 81.01,
+          "n": 21
+        },
+        {
+          "q": "25Q4",
+          "avg": 81.37,
+          "n": 23
+        },
+        {
+          "q": "26Q1",
+          "avg": 80.85,
+          "n": 4
+        },
+        {
+          "q": "26Q2",
+          "avg": 80.95,
+          "n": 13
+        },
+        {
+          "q": "26Q3",
+          "avg": 82.7,
+          "n": 10
+        }
+      ]
+    },
+    {
+      "id": "jiatai",
+      "name": "家泰嘉潤-丰藏",
+      "subName": "家泰嘉潤-丰藏 (萬大線LG10清水站・暫緩重劃區輕奢指標)",
+      "city": "新北市",
+      "district": "土城區",
+      "address": "新北市土城區明德路一段與青雲路口 (暫緩重劃區，建照114土建字第00128號)",
+      "coord": [
+        24.98068,
+        121.45404
+      ],
+      "color": "#d97706",
+      "theme": "amber",
+      "icon": "🏛️",
+      "tagText": "土城暫緩輕奢地標",
+      "url591": "https://newhouse.591.com.tw/139928",
+      "tolerance": 2.0,
+      "kpi": {
+        "mainPrice": "76.6",
+        "count": 88,
+        "range": "70.0~83.5",
+        "parking": "260",
+        "type1Title": "2房均價 (20坪)",
+        "type1Price": "76.5",
+        "type2Title": "3房均價 (31~33坪)",
+        "type2Price": "75.8"
+      },
+      "dateSpan": "2025/07 ～ 2026/08",
+      "latestDate": "2026/08",
+      "txCount": 88,
+      "sparkline": [
+        {
+          "q": "25Q3",
+          "avg": 74.57,
+          "n": 18
+        },
+        {
+          "q": "25Q4",
+          "avg": 75.49,
+          "n": 29
+        },
+        {
+          "q": "26Q1",
+          "avg": 77.25,
+          "n": 16
+        },
+        {
+          "q": "26Q2",
+          "avg": 78.1,
+          "n": 15
+        },
+        {
+          "q": "26Q3",
+          "avg": 79.71,
+          "n": 10
+        }
+      ]
+    },
+    {
+      "id": "youzuo",
+      "name": "友座明明德",
+      "subName": "友座明明德 (七張站100米・瑠公圳首排)",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區明德路（北新路二段・捷運七張站2號出口旁約100米）",
+      "coord": [
+        24.9752,
+        121.5428
+      ],
+      "color": "#e11d48",
+      "theme": "rose",
+      "icon": "🏛️",
+      "tagText": "七張站100米・瑠公圳首排・耐震六級綠建築",
+      "url591": "https://newhouse.591.com.tw/139524",
+      "tolerance": 1.25,
+      "kpi": {
+        "mainPrice": "99.5",
+        "count": 94,
+        "range": "95.0 ~ 104.5萬",
+        "parking": "300萬",
+        "type1Price": "98.5萬/坪",
+        "type2Price": "97.8萬/坪",
+        "type1Title": "2房格局均價",
+        "type2Title": "3/4房格局均價"
+      },
+      "dateSpan": "2025/11/20 ～ 2026/08/12",
+      "latestDate": "2026/08/12",
+      "txCount": 94,
+      "sparkline": [
+        {
+          "q": "25Q4",
+          "avg": 99.13,
+          "n": 23
+        },
+        {
+          "q": "26Q1",
+          "avg": 99.94,
+          "n": 15
+        },
+        {
+          "q": "26Q2",
+          "avg": 99.18,
+          "n": 37
+        },
+        {
+          "q": "26Q3",
+          "avg": 100.46,
+          "n": 19
+        }
+      ]
+    },
+    {
+      "id": "xinshuo",
+      "name": "新碩永傳",
+      "subName": "新碩永傳 (永和國小正對面・千坪SC雙塔)",
+      "city": "新北市",
+      "district": "永和區",
+      "address": "新北市永和區中正路388號旁（正對永和國小・近永安市場站）",
+      "coord": [
+        25.0015,
+        121.5178
+      ],
+      "color": "#854d0e",
+      "theme": "amber",
+      "icon": "🏛️",
+      "tagText": "永和國小正對面・千坪大基地・SC純鋼骨制震雙塔",
+      "url591": "https://newhouse.591.com.tw/137424",
+      "tolerance": 1.5,
+      "kpi": {
+        "mainPrice": "100.6",
+        "count": 142,
+        "range": "84.1 ~ 107.4萬",
+        "parking": "300萬",
+        "type1Title": "2/3房格局均價",
+        "type1Price": "98.2萬/坪",
+        "type2Title": "4房大坪數均價",
+        "type2Price": "97.5萬/坪"
+      },
+      "dateSpan": "2025/11/19 ～ 2026/08/18",
+      "latestDate": "2026/08/18",
+      "txCount": 142,
+      "sparkline": [
+        {
+          "q": "25Q4",
+          "avg": 100.96,
+          "n": 28
+        },
+        {
+          "q": "26Q1",
+          "avg": 100.91,
+          "n": 38
+        },
+        {
+          "q": "26Q2",
+          "avg": 99.92,
+          "n": 40
+        },
+        {
+          "q": "26Q3",
+          "avg": 100.57,
+          "n": 36
+        }
+      ]
+    },
+    {
+      "id": "weiju",
+      "name": "偉鉅中山双匯",
+      "subName": "偉鉅中山双匯 (捷運中和站一巷靜・永和路商圈)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "新北市中和區永和路與永和路8巷口（近中山路二段、大潤發/全聯中和店、捷運中和站）",
+      "coord": [
+        25.0031,
+        121.5001
+      ],
+      "color": "#0284c7",
+      "theme": "blue",
+      "icon": "🏙️",
+      "tagText": "捷運中和站400米・威力廣場商圈・精品靜巷宅",
+      "url591": "https://news.591.com.tw/article/11111",
+      "tolerance": 1.0,
+      "kpi": {
+        "mainPrice": "78.9",
+        "count": 16,
+        "range": "75.7 ~ 82.7萬",
+        "parking": "180萬",
+        "type1Title": "1/2房小坪數均價",
+        "type1Price": "79.2萬/坪",
+        "type2Title": "3房家庭戶均價",
+        "type2Price": "77.4萬/坪"
+      },
+      "dateSpan": "2026/07/08 ～ 2026/08/15",
+      "latestDate": "2026/08/15",
+      "txCount": 16,
+      "sparkline": [
+        {
+          "q": "26Q3",
+          "avg": 78.93,
+          "n": 16
+        }
+      ]
+    },
+    {
+      "id": "shuangjieyun",
+      "name": "偉鉅雙捷韻",
+      "subName": "偉鉅雙捷韻 (景安雙捷商圈・板南公園旁)",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "新北市中和區中正路167巷64號旁（中興街132巷口・近捷運景安站、板南公園）",
+      "coord": [
+        24.99218,
+        121.49928
+      ],
+      "color": "#4f46e5",
+      "theme": "blue",
+      "icon": "🚇",
+      "tagText": "景安雙捷生活圈・板南公園旁・40戶純住精品宅",
+      "url591": "https://newhouse.591.com.tw/141617",
+      "tolerance": 1.0,
+      "kpi": {
+        "mainPrice": "72.9",
+        "count": 3,
+        "range": "71.5 ~ 73.9萬",
+        "parking": "150萬",
+        "type1Title": "主力2房均價",
+        "type1Price": "72.9萬/坪",
+        "type2Title": "總價帶門檻",
+        "type2Price": "1,120~1,270萬"
+      },
+      "dateSpan": "2026/07/20 ～ 2026/08/10",
+      "latestDate": "2026/08/10",
+      "txCount": 3,
+      "sparkline": [
+        {
+          "q": "26Q3",
+          "avg": 72.91,
+          "n": 3
+        }
+      ]
+    }
+  ]
+}
