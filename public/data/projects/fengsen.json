@@ -12,7 +12,7 @@
   "tagText": "2146坪森鄰純住",
   "kpi": {
     "mainPrice": "72.6",
-    "count": 206,
+    "count": 208,
     "range": "61.6~94.3",
     "parking": "250",
     "type1Title": "2房格局均價",
@@ -436,6 +436,30 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026/11/15",
+      "floor": "8F",
+      "unit": "D01",
+      "tower": "乙棟",
+      "type": "3房",
+      "ping": 38.74,
+      "price": "3,048萬",
+      "parking": "250萬",
+      "unitPrice": 72.22,
+      "official_label": "乙棟D01-08F號"
+    },
+    {
+      "date": "2026/11/13",
+      "floor": "9F",
+      "unit": "G01",
+      "tower": "丙棟",
+      "type": "3房",
+      "ping": 35.76,
+      "price": "2,982萬",
+      "parking": "295萬",
+      "unitPrice": 75.14,
+      "official_label": "丙棟G01-09F號"
+    },
     {
       "date": "2026/11/10",
       "floor": "7F",
